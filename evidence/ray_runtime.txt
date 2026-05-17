@@ -1,0 +1,10 @@
+Ray abnormal-device detection evidence
+input=D:\university\4_2\Cloud Computing\project2\Comp3006J MiniProject 2 Dataset.csv
+output=D:\university\4_2\Cloud Computing\project2\outputs\abnormal_devices.csv
+python=3.10.9
+ray=2.55.1
+rows=50000
+chunks=8
+abnormal_devices=226
+runtime_seconds=6.4889
+mode=Ray local mode

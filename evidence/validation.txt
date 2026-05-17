@@ -1,0 +1,24 @@
+Validation evidence
+dataset_rows=50000
+
+Check 1: event count by sensor type
+direct_python_temperature=11178
+mapreduce_temperature=11178
+all_sensor_type_counts_match=True
+
+Check 2: warning/error count by building
+direct_python_Library=1622
+mapreduce_Library=1622
+all_building_counts_match=True
+
+Check 3: top 10 most active devices
+direct_python_top_device=('D0302', 695)
+mapreduce_top_device=('D0302', 695)
+top10_devices_match=True
+
+Check 4: Ray abnormal-device output
+direct_python_abnormal_count=226
+ray_output_abnormal_count=226
+all_ray_abnormal_reasons_match=True
+first_ray_device=D0001
+first_ray_device_direct_reasons=['repeated errors', 'repeated high temperature']
